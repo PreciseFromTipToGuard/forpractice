@@ -3,3 +3,9 @@ krumpli
 tej
 alma
 paprika
+
+liszt
+cukor
+tojas
+vaj
+lekvar
