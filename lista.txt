@@ -21,3 +21,6 @@ domestos
 w5
 kis lapat
 sepru
+
+hatizsak
+esokabat
