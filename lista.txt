@@ -33,3 +33,7 @@ uszosapka
 
 toll
 fuzet
+
+talak
+bogrek
+evoeszkozok
