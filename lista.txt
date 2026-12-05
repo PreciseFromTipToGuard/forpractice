@@ -37,3 +37,6 @@ fuzet
 talak
 bogrek
 evoeszkozok
+
+focilabda
+kesztyu
