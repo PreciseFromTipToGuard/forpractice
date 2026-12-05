@@ -30,3 +30,6 @@ kave fozo
 
 uszoszemuveg
 uszosapka
+
+toll
+fuzet
