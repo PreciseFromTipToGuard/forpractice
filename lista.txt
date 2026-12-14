@@ -40,3 +40,6 @@ evoeszkozok
 
 focilabda
 kesztyu
+
+madareteto
+magok
