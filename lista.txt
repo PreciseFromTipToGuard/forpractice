@@ -43,3 +43,6 @@ kesztyu
 
 madareteto
 magok
+
+kotal
+tiszta víz
